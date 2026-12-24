@@ -1,0 +1,13 @@
+SEO_Info.txt - Roman Itineraries (index.html)
+Last_Updated: 24/12/2026 09:52
+
+Page title: Roman Itineraries - every stop on the ancient road lists, with a map
+Meta description: Search 12,070 stops from eleven ancient itineraries: the Antonine Itinerary, the Vicarello cups, the Bordeaux Itinerary, the Peutinger map, the Ravenna Cosmography and Arrian's Black Sea voyage, with distances, modern places and a map.
+Heading (h1): Roman Itineraries
+Squarespace page address (suggested, not made yet): https://www.winchesterrtt.com/roman-itineraries
+Squarespace browser title: Roman Itineraries - every stop on the ancient road lists, with a map — Winchester Rogue Traders
+GitHub repository and Pages address (suggested, not made yet): repository Roman_Itineraries; address https://winchesterrtt-sudo.github.io/Roman_Itineraries/
+Keywords: Roman itineraries, Antonine Itinerary, Itinerarium Antonini, Peutinger map, Tabula Peutingeriana, Vicarello cups, Bordeaux Itinerary, Itinerarium Burdigalense, Ravenna Cosmography, Arrian Periplus, Tongeren milestone, Lapis Pollae, Rutilius Namatianus, Horace journey to Brundisium, Itinerario de Barro, Astorga tablets, Theophanes archive, papyrus itinerary, Roman roads, Roman road stations, mansio
+
+Embed code for Squarespace (Code block; change the address if the repository gets another name):
+<iframe src="https://winchesterrtt-sudo.github.io/Roman_Itineraries/" title="Roman Itineraries" width="100%" height="1100" style="border:0;display:block" loading="lazy" allowfullscreen></iframe>

@@ -1,0 +1,25 @@
+GitHub_Topics.txt - Roman Itineraries
+Last_Updated: 24/12/2026 08:37
+
+Paste the line below into the Topics box on the repository's About cog. At most 20 topics.
+
+roman-roads roman-itineraries antonine-itinerary tabula-peutingeriana peutinger-map ravenna-cosmography roman-empire ancient-rome roman-history historical-geography ancient-geography gazetteer searchable-database openseadragon open-data digital-humanities javascript
+
+One per line:
+roman-roads
+roman-itineraries
+antonine-itinerary
+tabula-peutingeriana
+peutinger-map
+ravenna-cosmography
+roman-empire
+ancient-rome
+roman-history
+historical-geography
+ancient-geography
+gazetteer
+searchable-database
+openseadragon
+open-data
+digital-humanities
+javascript
