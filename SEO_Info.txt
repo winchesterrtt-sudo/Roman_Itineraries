@@ -1,8 +1,8 @@
 SEO_Info.txt - Roman Itineraries (index.html)
-Last_Updated: 24/12/2026 09:52
+Last_Updated: 24/12/2026 15:27
 
 Page title: Roman Itineraries - every stop on the ancient road lists, with a map
-Meta description: Search 12,070 stops from eleven ancient itineraries: the Antonine Itinerary, the Vicarello cups, the Bordeaux Itinerary, the Peutinger map, the Ravenna Cosmography and Arrian's Black Sea voyage, with distances, modern places and a map.
+Meta description: Search 11,395 stops from eleven ancient itineraries: the Antonine Itinerary, the Vicarello cups, the Bordeaux Itinerary, the Peutinger map, the Ravenna Cosmography and Arrian's Black Sea voyage, with distances, modern places and a map.
 Heading (h1): Roman Itineraries
 Squarespace page address (suggested, not made yet): https://www.winchesterrtt.com/roman-itineraries
 Squarespace browser title: Roman Itineraries - every stop on the ancient road lists, with a map — Winchester Rogue Traders

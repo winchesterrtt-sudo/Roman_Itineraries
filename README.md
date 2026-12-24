@@ -7,14 +7,14 @@ A searchable list of the stops on eleven ancient itineraries, with each road dra
 | Antonine Itinerary: land routes | 2,752 | 94% |
 | Antonine Itinerary: sea routes | 194 | 93% |
 | Vicarello cups | 423 | 98% |
-| Bordeaux Itinerary | 474 | 93% |
-| Peutinger map | 2,650 | 83% |
-| Ravenna Cosmography | 5,172 | 36% |
+| Bordeaux Itinerary | 474 | 95% |
+| Peutinger map | 2,650 | 85% |
+| Ravenna Cosmography | 4,497 | 51% |
 | Arrian's voyage round the Black Sea | 162 | 75% |
 | Road lists on stone, clay and wood | 86 | 97% |
 | Rutilius Namatianus' voyage up the coast | 24 | 96% |
 | Horace's journey to Brundisium | 19 | 89% |
-| Road lists on papyrus | 114 | 88% |
+| Road lists on papyrus | 114 | 89% |
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
@@ -38,7 +38,7 @@ A placed stop is an identification, not a proof. Doubtful places are marked. The
 - Road lists on stone (Polla, Tongeren, Autun, Azraq), clay (Astorga) and wood (Vindolanda): LIST v1.2, CC BY 4.0, from EDCS and EDH.
 - Road lists on papyrus (P.Ryl. 4 628 and 638, P.Oxy. 42 3052, SB XXVI 16607): Papyri.info, Duke Databank of Documentary Papyri (https://papyri.info), CC BY 3.0.
 - Rutilius Namatianus, De Reditu Suo, and Horace, Satires 1.5: public domain, read in the Tesserae and Perseus copies.
-- Places: Pleiades (https://pleiades.stoa.org), CC BY 3.0; GeoNames, CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; ToposText; Digital Britannia, (c) Mike Haken 2026, Roman Roads Research Association, CC BY-NC 4.0 (https://www.roadsofromanbritain.org/digital-britannia/downloads.html): the positions of Carriden, West Stow, Chigwell, Stamford Bridge, Bridgend and West Wickham, moved by 50 m; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
+- Places: Pleiades (https://pleiades.stoa.org), CC BY 3.0; GeoNames, CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; ToposText; Desert Networks (CC BY 4.0); Trismegistos Geo (https://www.trismegistos.org/geo/, CC BY-SA 4.0); the Geoportale Nazionale per l'Archeologia (https://gna.cultura.gov.it, CC BY 4.0); Tabula Imperii Byzantini; Digital Britannia, (c) Mike Haken 2026, Roman Roads Research Association, CC BY-NC 4.0 (https://www.roadsofromanbritain.org/digital-britannia/downloads.html): the positions of Carriden, West Stow, Chigwell, Stamford Bridge, Bridgend and West Wickham, moved by 50 m; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
 - Ptolemy, Geography: G. Graßhoff and O. Defaux, Catalog of Ptolemy's Geography (2019), https://doi.org/10.5281/zenodo.3585758, CC BY 4.0.
 - Heights of the land: GeoNames, CC BY 4.0. Miles along known roads: Itiner-e (https://itiner-e.org), CC BY 4.0, and Digital Britannia.
 - Background map: The Roman Empire, AD 125 (https://www.winchesterrtt.com/roman-maps), with its own credits.
