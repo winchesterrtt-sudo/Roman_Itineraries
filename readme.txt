@@ -1,22 +1,29 @@
 ROMAN ITINERARIES
 =================
 
-A searchable list of the stops on eleven ancient itineraries, with each road drawn on a map of the Roman Empire.
+A searchable list of the stops on eighteen ancient itineraries, with each road drawn on a map of the Roman Empire.
 
-Antonine Itinerary: land routes: 2,752 stops, 2,602 matched (1,658 high, 887 medium, 57 low), 150 unmatched (59 with an estimated point), 94.5% complete
-Antonine Itinerary: sea routes: 194 stops, 192 matched (100 high, 90 medium, 2 low), 2 unmatched (2 with an estimated point), 99.0% complete
+Antonine Itinerary: land routes: 2,752 stops, 2,605 matched (1,659 high, 889 medium, 57 low), 147 unmatched (60 with an estimated point), 94.7% complete
+Antonine Itinerary: sea routes: 194 stops, 192 matched (101 high, 89 medium, 2 low), 2 unmatched (2 with an estimated point), 99.0% complete
 Vicarello cups: 423 stops, 423 matched (341 high, 71 medium, 11 low), 0 unmatched (0 with an estimated point), 100.0% complete
 Bordeaux Itinerary: 474 stops, 457 matched (283 high, 160 medium, 14 low), 17 unmatched (15 with an estimated point), 96.4% complete
-Peutinger map: 2,650 stops, 2,312 matched (1,089 high, 1,098 medium, 125 low), 338 unmatched (24 with an estimated point), 87.2% complete
+Peutinger map: 2,650 stops, 2,318 matched (1,094 high, 1,098 medium, 126 low), 332 unmatched (24 with an estimated point), 87.5% complete
 Ravenna Cosmography: 4,497 stops, 2,407 matched (724 high, 1,583 medium, 100 low), 2,090 unmatched (2 with an estimated point), 53.5% complete
 Arrian's voyage round the Black Sea: 162 stops, 140 matched (77 high, 50 medium, 13 low), 22 unmatched (7 with an estimated point), 86.4% complete
 Road lists on stone, clay and wood: 95 stops, 90 matched (44 high, 45 medium, 1 low), 5 unmatched (0 with an estimated point), 94.7% complete
 Rutilius Namatianus' voyage up the coast: 24 stops, 23 matched (10 high, 12 medium, 1 low), 1 unmatched (0 with an estimated point), 95.8% complete
 Horace's journey to Brundisium: 19 stops, 17 matched (14 high, 3 medium, 0 low), 2 unmatched (0 with an estimated point), 89.5% complete
 Road lists on papyrus: 114 stops, 101 matched (55 high, 39 medium, 7 low), 13 unmatched (0 with an estimated point), 88.6% complete
-All itineraries: 11,404 stops, 8,764 matched (4,395 high, 4,038 medium, 331 low), 2,640 unmatched (109 with an estimated point), 76.9% complete
-All except Ravenna: 6,907 stops, 6,357 matched (3,671 high, 2,455 medium, 231 low), 550 unmatched (107 with an estimated point), 92.0% complete
-Last updated: 25/12/2026 11:33
+Stadiasmus of the Great Sea: 348 stops, 274 matched (122 high, 133 medium, 19 low), 74 unmatched (0 with an estimated point), 78.7% complete
+Menippus' voyage round the Black Sea: 52 stops, 48 matched (31 high, 16 medium, 1 low), 4 unmatched (0 with an estimated point), 92.3% complete
+Isidore's Parthian Stations: 70 stops, 30 matched (6 high, 16 medium, 8 low), 40 unmatched (0 with an estimated point), 42.9% complete
+Marcian's Outer Sea: 105 stops, 49 matched (4 high, 37 medium, 8 low), 56 unmatched (0 with an estimated point), 46.7% complete
+Periplus of the Erythraean Sea: 93 stops, 70 matched (5 high, 47 medium, 18 low), 23 unmatched (0 with an estimated point), 75.3% complete
+Anonymous guide to the Black Sea: 169 stops, 151 matched (70 high, 66 medium, 15 low), 18 unmatched (0 with an estimated point), 89.3% complete
+Pseudo-Scylax, round the inhabited world: 755 stops, 653 matched (9 high, 514 medium, 130 low), 102 unmatched (0 with an estimated point), 86.5% complete
+All itineraries: 12,996 stops, 10,048 matched (4,649 high, 4,868 medium, 531 low), 2,948 unmatched (110 with an estimated point), 77.3% complete
+All except Ravenna: 8,499 stops, 7,641 matched (3,925 high, 3,285 medium, 431 low), 858 unmatched (108 with an estimated point), 89.9% complete
+Last updated: 26/12/2026 20:56
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
@@ -37,6 +44,10 @@ SOURCES
 - Peutinger map: OmnesViae, Rene Voorburg (https://omnesviae.org), MIT licence.
 - Ravenna Cosmography: M. Pinder and G. Parthey, Ravennatis anonymi Cosmographia (Berlin 1860), public domain.
 - Arrian, Periplus Ponti Euxini: Perseus Digital Library (https://www.perseus.tufts.edu/), CC BY-SA 4.0.
+- Stadiasmus Maris Magni (B. Kiesling and L. Isaksen, 2014), Menippus in the epitome of Marcian (B. Kiesling), both translated from K. Mueller, Geographi Graeci Minores I (1855), and Isidore of Charax, Parthian Stations (W. H. Schoff, 1914, public domain): ToposText (https://topostext; two lines of Menippus from Stephanus of Byzantium, Ethnica (A. Meineke, 1849, public domain).org), with acknowledgement.
+- Marcian of Heraclea, Periplus of the Outer Sea (W. H. Schoff, 1927) and The Periplus of the Erythraean Sea (W. H. Schoff, 1912): public domain, read in ToposText.
+- Pseudo-Scylax: translation of B. Kiesling in ToposText, non-commercial use with acknowledgement; names and order of places only.
+- Anonymous Periplus of the Black Sea: Greek text from First1KGreek, Open Greek and Latin (https://opengreekandlatin.github.io/First1KGreek/), CC BY-SA 4.0; names given in Latin letters.
 - Road lists on stone (Polla, Tongeren, Autun, Azraq), clay (Astorga) and wood (Vindolanda): LIST v1.2, CC BY 4.0, from EDCS and EDH.
 - Road lists on papyrus (P.Ryl. 4 628 and 638, P.Oxy. 42 3052, SB XXVI 16607): Papyri.info, Duke Databank of Documentary Papyri (https://papyri.info), CC BY 3.0.
 - Rutilius Namatianus, De Reditu Suo, and Horace, Satires 1.5: public domain, read in the Tesserae and Perseus copies.

@@ -1,24 +1,31 @@
 # Roman Itineraries
 
-A searchable list of the stops on eleven ancient itineraries, with each road drawn on a map of the Roman Empire.
+A searchable list of the stops on eighteen ancient itineraries, with each road drawn on a map of the Roman Empire.
 
 | Itinerary | Stops | Matched | High | Medium | Low | Unmatched | Estimated point | Complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Antonine Itinerary: land routes | 2,752 | 2,602 | 1,658 | 887 | 57 | 150 | 59 | 94.5% |
-| Antonine Itinerary: sea routes | 194 | 192 | 100 | 90 | 2 | 2 | 2 | 99.0% |
+| Antonine Itinerary: land routes | 2,752 | 2,605 | 1,659 | 889 | 57 | 147 | 60 | 94.7% |
+| Antonine Itinerary: sea routes | 194 | 192 | 101 | 89 | 2 | 2 | 2 | 99.0% |
 | Vicarello cups | 423 | 423 | 341 | 71 | 11 | 0 | 0 | 100.0% |
 | Bordeaux Itinerary | 474 | 457 | 283 | 160 | 14 | 17 | 15 | 96.4% |
-| Peutinger map | 2,650 | 2,312 | 1,089 | 1,098 | 125 | 338 | 24 | 87.2% |
+| Peutinger map | 2,650 | 2,318 | 1,094 | 1,098 | 126 | 332 | 24 | 87.5% |
 | Ravenna Cosmography | 4,497 | 2,407 | 724 | 1,583 | 100 | 2,090 | 2 | 53.5% |
 | Arrian's voyage round the Black Sea | 162 | 140 | 77 | 50 | 13 | 22 | 7 | 86.4% |
 | Road lists on stone, clay and wood | 95 | 90 | 44 | 45 | 1 | 5 | 0 | 94.7% |
 | Rutilius Namatianus' voyage up the coast | 24 | 23 | 10 | 12 | 1 | 1 | 0 | 95.8% |
 | Horace's journey to Brundisium | 19 | 17 | 14 | 3 | 0 | 2 | 0 | 89.5% |
 | Road lists on papyrus | 114 | 101 | 55 | 39 | 7 | 13 | 0 | 88.6% |
-| All itineraries | 11,404 | 8,764 | 4,395 | 4,038 | 331 | 2,640 | 109 | 76.9% |
-| All except Ravenna | 6,907 | 6,357 | 3,671 | 2,455 | 231 | 550 | 107 | 92.0% |
+| Stadiasmus of the Great Sea | 348 | 274 | 122 | 133 | 19 | 74 | 0 | 78.7% |
+| Menippus' voyage round the Black Sea | 52 | 48 | 31 | 16 | 1 | 4 | 0 | 92.3% |
+| Isidore's Parthian Stations | 70 | 30 | 6 | 16 | 8 | 40 | 0 | 42.9% |
+| Marcian's Outer Sea | 105 | 49 | 4 | 37 | 8 | 56 | 0 | 46.7% |
+| Periplus of the Erythraean Sea | 93 | 70 | 5 | 47 | 18 | 23 | 0 | 75.3% |
+| Anonymous guide to the Black Sea | 169 | 151 | 70 | 66 | 15 | 18 | 0 | 89.3% |
+| Pseudo-Scylax, round the inhabited world | 755 | 653 | 9 | 514 | 130 | 102 | 0 | 86.5% |
+| All itineraries | 12,996 | 10,048 | 4,649 | 4,868 | 531 | 2,948 | 110 | 77.3% |
+| All except Ravenna | 8,499 | 7,641 | 3,925 | 3,285 | 431 | 858 | 108 | 89.9% |
 
-Last updated: 25/12/2026 11:33
+Last updated: 26/12/2026 20:56
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
@@ -39,6 +46,10 @@ A placed stop is an identification, not a proof. Doubtful places are marked. The
 - Peutinger map: OmnesViae, Rene Voorburg (https://omnesviae.org), MIT licence.
 - Ravenna Cosmography: M. Pinder and G. Parthey, Ravennatis anonymi Cosmographia (Berlin 1860), public domain.
 - Arrian, Periplus Ponti Euxini: Perseus Digital Library (https://www.perseus.tufts.edu/), CC BY-SA 4.0.
+- Stadiasmus Maris Magni (B. Kiesling and L. Isaksen, 2014), Menippus in the epitome of Marcian (B. Kiesling), both translated from K. Mueller, Geographi Graeci Minores I (1855), and Isidore of Charax, Parthian Stations (W. H. Schoff, 1914, public domain): ToposText (https://topostext; two lines of Menippus from Stephanus of Byzantium, Ethnica (A. Meineke, 1849, public domain).org), with acknowledgement.
+- Marcian of Heraclea, Periplus of the Outer Sea (W. H. Schoff, 1927) and The Periplus of the Erythraean Sea (W. H. Schoff, 1912): public domain, read in ToposText.
+- Pseudo-Scylax: translation of B. Kiesling in ToposText, non-commercial use with acknowledgement; names and order of places only.
+- Anonymous Periplus of the Black Sea: Greek text from First1KGreek, Open Greek and Latin (https://opengreekandlatin.github.io/First1KGreek/), CC BY-SA 4.0; names given in Latin letters.
 - Road lists on stone (Polla, Tongeren, Autun, Azraq), clay (Astorga) and wood (Vindolanda): LIST v1.2, CC BY 4.0, from EDCS and EDH.
 - Road lists on papyrus (P.Ryl. 4 628 and 638, P.Oxy. 42 3052, SB XXVI 16607): Papyri.info, Duke Databank of Documentary Papyri (https://papyri.info), CC BY 3.0.
 - Rutilius Namatianus, De Reditu Suo, and Horace, Satires 1.5: public domain, read in the Tesserae and Perseus copies.
