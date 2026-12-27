@@ -3,12 +3,12 @@ ROMAN ITINERARIES
 
 A searchable list of the stops on nineteen ancient itineraries, with each road drawn on a map of the Roman Empire.
 
-Antonine Itinerary: land routes: 2,752 stops, 2,605 matched (1,659 high, 889 medium, 57 low), 147 unmatched (60 with an estimated point), 94.7% complete
+Antonine Itinerary: land routes: 3,024 stops, 2,873 matched (1,840 high, 964 medium, 69 low), 151 unmatched (60 with an estimated point), 95.0% complete
 Antonine Itinerary: sea routes: 194 stops, 192 matched (101 high, 89 medium, 2 low), 2 unmatched (2 with an estimated point), 99.0% complete
 Vicarello cups: 423 stops, 423 matched (341 high, 71 medium, 11 low), 0 unmatched (0 with an estimated point), 100.0% complete
 Bordeaux Itinerary: 474 stops, 457 matched (283 high, 160 medium, 14 low), 17 unmatched (15 with an estimated point), 96.4% complete
-Peutinger map: 2,650 stops, 2,318 matched (1,094 high, 1,098 medium, 126 low), 332 unmatched (25 with an estimated point), 87.5% complete
-Ravenna Cosmography: 4,493 stops, 2,474 matched (724 high, 1,643 medium, 107 low), 2,019 unmatched (15 with an estimated point), 55.1% complete
+Peutinger map: 2,650 stops, 2,318 matched (1,093 high, 1,099 medium, 126 low), 332 unmatched (25 with an estimated point), 87.5% complete
+Ravenna Cosmography: 4,493 stops, 2,475 matched (724 high, 1,643 medium, 108 low), 2,018 unmatched (15 with an estimated point), 55.1% complete
 Arrian's voyage round the Black Sea: 162 stops, 141 matched (77 high, 51 medium, 13 low), 21 unmatched (7 with an estimated point), 87.0% complete
 Road lists on stone, clay and wood: 95 stops, 90 matched (44 high, 45 medium, 1 low), 5 unmatched (0 with an estimated point), 94.7% complete
 Rutilius Namatianus' voyage up the coast: 24 stops, 23 matched (10 high, 12 medium, 1 low), 1 unmatched (0 with an estimated point), 95.8% complete
@@ -22,9 +22,9 @@ Periplus of the Erythraean Sea: 93 stops, 70 matched (5 high, 47 medium, 18 low)
 Anonymous guide to the Black Sea: 169 stops, 153 matched (70 high, 68 medium, 15 low), 16 unmatched (0 with an estimated point), 90.5% complete
 Pseudo-Scylax, round the inhabited world: 755 stops, 662 matched (9 high, 523 medium, 130 low), 93 unmatched (0 with an estimated point), 87.7% complete
 Cups of Hadrian's Wall: 17 stops, 17 matched (14 high, 1 medium, 2 low), 0 unmatched (0 with an estimated point), 100.0% complete
-All itineraries: 13,009 stops, 10,158 matched (4,665 high, 4,952 medium, 541 low), 2,851 unmatched (126 with an estimated point), 78.1% complete
-All except Ravenna: 8,516 stops, 7,684 matched (3,941 high, 3,309 medium, 434 low), 832 unmatched (111 with an estimated point), 90.2% complete
-Last updated: 27/12/2026 00:38
+All itineraries: 13,281 stops, 10,427 matched (4,845 high, 5,028 medium, 554 low), 2,854 unmatched (126 with an estimated point), 78.5% complete
+All except Ravenna: 8,788 stops, 7,952 matched (4,121 high, 3,385 medium, 446 low), 836 unmatched (111 with an estimated point), 90.5% complete
+Last updated: 27/12/2026 10:41
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 

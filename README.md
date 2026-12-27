@@ -4,12 +4,12 @@ A searchable list of the stops on nineteen ancient itineraries, with each road d
 
 | Itinerary | Stops | Matched | High | Medium | Low | Unmatched | Estimated point | Complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Antonine Itinerary: land routes | 2,752 | 2,605 | 1,659 | 889 | 57 | 147 | 60 | 94.7% |
+| Antonine Itinerary: land routes | 3,024 | 2,873 | 1,840 | 964 | 69 | 151 | 60 | 95.0% |
 | Antonine Itinerary: sea routes | 194 | 192 | 101 | 89 | 2 | 2 | 2 | 99.0% |
 | Vicarello cups | 423 | 423 | 341 | 71 | 11 | 0 | 0 | 100.0% |
 | Bordeaux Itinerary | 474 | 457 | 283 | 160 | 14 | 17 | 15 | 96.4% |
-| Peutinger map | 2,650 | 2,318 | 1,094 | 1,098 | 126 | 332 | 25 | 87.5% |
-| Ravenna Cosmography | 4,493 | 2,474 | 724 | 1,643 | 107 | 2,019 | 15 | 55.1% |
+| Peutinger map | 2,650 | 2,318 | 1,093 | 1,099 | 126 | 332 | 25 | 87.5% |
+| Ravenna Cosmography | 4,493 | 2,475 | 724 | 1,643 | 108 | 2,018 | 15 | 55.1% |
 | Arrian's voyage round the Black Sea | 162 | 141 | 77 | 51 | 13 | 21 | 7 | 87.0% |
 | Road lists on stone, clay and wood | 95 | 90 | 44 | 45 | 1 | 5 | 0 | 94.7% |
 | Rutilius Namatianus' voyage up the coast | 24 | 23 | 10 | 12 | 1 | 1 | 0 | 95.8% |
@@ -23,10 +23,10 @@ A searchable list of the stops on nineteen ancient itineraries, with each road d
 | Anonymous guide to the Black Sea | 169 | 153 | 70 | 68 | 15 | 16 | 0 | 90.5% |
 | Pseudo-Scylax, round the inhabited world | 755 | 662 | 9 | 523 | 130 | 93 | 0 | 87.7% |
 | Cups of Hadrian's Wall | 17 | 17 | 14 | 1 | 2 | 0 | 0 | 100.0% |
-| All itineraries | 13,009 | 10,158 | 4,665 | 4,952 | 541 | 2,851 | 126 | 78.1% |
-| All except Ravenna | 8,516 | 7,684 | 3,941 | 3,309 | 434 | 832 | 111 | 90.2% |
+| All itineraries | 13,281 | 10,427 | 4,845 | 5,028 | 554 | 2,854 | 126 | 78.5% |
+| All except Ravenna | 8,788 | 7,952 | 4,121 | 3,385 | 446 | 836 | 111 | 90.5% |
 
-Last updated: 27/12/2026 00:38
+Last updated: 27/12/2026 10:41
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
