@@ -24,7 +24,7 @@ Pseudo-Scylax, round the inhabited world: 755 stops, 662 matched (9 high, 523 me
 Cups of Hadrian's Wall: 17 stops, 17 matched (14 high, 1 medium, 2 low), 0 unmatched (0 with an estimated point), 100.0% complete
 All itineraries: 13,281 stops, 10,427 matched (4,845 high, 5,028 medium, 554 low), 2,854 unmatched (126 with an estimated point), 78.5% complete
 All except Ravenna: 8,788 stops, 7,952 matched (4,121 high, 3,385 medium, 446 low), 836 unmatched (111 with an estimated point), 90.5% complete
-Last updated: 27/12/2026 11:04
+Last updated: 27/12/2026 11:56
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 

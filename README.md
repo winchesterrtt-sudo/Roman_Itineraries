@@ -26,7 +26,7 @@ A searchable list of the stops on nineteen ancient itineraries, with each road d
 | All itineraries | 13,281 | 10,427 | 4,845 | 5,028 | 554 | 2,854 | 126 | 78.5% |
 | All except Ravenna | 8,788 | 7,952 | 4,121 | 3,385 | 446 | 836 | 111 | 90.5% |
 
-Last updated: 27/12/2026 11:04
+Last updated: 27/12/2026 11:56
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
