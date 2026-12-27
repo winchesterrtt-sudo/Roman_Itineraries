@@ -1,6 +1,6 @@
 # Roman Itineraries
 
-A searchable list of the stops on eighteen ancient itineraries, with each road drawn on a map of the Roman Empire.
+A searchable list of the stops on nineteen ancient itineraries, with each road drawn on a map of the Roman Empire.
 
 | Itinerary | Stops | Matched | High | Medium | Low | Unmatched | Estimated point | Complete |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -8,24 +8,25 @@ A searchable list of the stops on eighteen ancient itineraries, with each road d
 | Antonine Itinerary: sea routes | 194 | 192 | 101 | 89 | 2 | 2 | 2 | 99.0% |
 | Vicarello cups | 423 | 423 | 341 | 71 | 11 | 0 | 0 | 100.0% |
 | Bordeaux Itinerary | 474 | 457 | 283 | 160 | 14 | 17 | 15 | 96.4% |
-| Peutinger map | 2,650 | 2,318 | 1,094 | 1,098 | 126 | 332 | 24 | 87.5% |
-| Ravenna Cosmography | 4,497 | 2,407 | 724 | 1,583 | 100 | 2,090 | 2 | 53.5% |
-| Arrian's voyage round the Black Sea | 162 | 140 | 77 | 50 | 13 | 22 | 7 | 86.4% |
+| Peutinger map | 2,650 | 2,318 | 1,094 | 1,098 | 126 | 332 | 25 | 87.5% |
+| Ravenna Cosmography | 4,493 | 2,474 | 724 | 1,643 | 107 | 2,019 | 15 | 55.1% |
+| Arrian's voyage round the Black Sea | 162 | 141 | 77 | 51 | 13 | 21 | 7 | 87.0% |
 | Road lists on stone, clay and wood | 95 | 90 | 44 | 45 | 1 | 5 | 0 | 94.7% |
 | Rutilius Namatianus' voyage up the coast | 24 | 23 | 10 | 12 | 1 | 1 | 0 | 95.8% |
 | Horace's journey to Brundisium | 19 | 17 | 14 | 3 | 0 | 2 | 0 | 89.5% |
-| Road lists on papyrus | 114 | 101 | 55 | 39 | 7 | 13 | 0 | 88.6% |
-| Stadiasmus of the Great Sea | 348 | 274 | 122 | 133 | 19 | 74 | 0 | 78.7% |
+| Road lists on papyrus | 114 | 101 | 55 | 39 | 7 | 13 | 2 | 88.6% |
+| Stadiasmus of the Great Sea | 348 | 286 | 124 | 141 | 21 | 62 | 0 | 82.2% |
 | Menippus' voyage round the Black Sea | 52 | 48 | 31 | 16 | 1 | 4 | 0 | 92.3% |
-| Isidore's Parthian Stations | 70 | 30 | 6 | 16 | 8 | 40 | 0 | 42.9% |
+| Isidore's Parthian Stations | 70 | 32 | 6 | 19 | 7 | 38 | 0 | 45.7% |
 | Marcian's Outer Sea | 105 | 49 | 4 | 37 | 8 | 56 | 0 | 46.7% |
 | Periplus of the Erythraean Sea | 93 | 70 | 5 | 47 | 18 | 23 | 0 | 75.3% |
-| Anonymous guide to the Black Sea | 169 | 151 | 70 | 66 | 15 | 18 | 0 | 89.3% |
-| Pseudo-Scylax, round the inhabited world | 755 | 653 | 9 | 514 | 130 | 102 | 0 | 86.5% |
-| All itineraries | 12,996 | 10,048 | 4,649 | 4,868 | 531 | 2,948 | 110 | 77.3% |
-| All except Ravenna | 8,499 | 7,641 | 3,925 | 3,285 | 431 | 858 | 108 | 89.9% |
+| Anonymous guide to the Black Sea | 169 | 153 | 70 | 68 | 15 | 16 | 0 | 90.5% |
+| Pseudo-Scylax, round the inhabited world | 755 | 662 | 9 | 523 | 130 | 93 | 0 | 87.7% |
+| Cups of Hadrian's Wall | 17 | 17 | 14 | 1 | 2 | 0 | 0 | 100.0% |
+| All itineraries | 13,009 | 10,158 | 4,665 | 4,952 | 541 | 2,851 | 126 | 78.1% |
+| All except Ravenna | 8,516 | 7,684 | 3,941 | 3,309 | 434 | 832 | 111 | 90.2% |
 
-Last updated: 26/12/2026 20:56
+Last updated: 27/12/2026 00:38
 
 Live page (suggested address): https://www.winchesterrtt.com/roman-itineraries
 
@@ -42,7 +43,7 @@ A placed stop is an identification, not a proof. Doubtful places are marked. The
 
 ## Sources
 - Antonine Itinerary and Bordeaux Itinerary: G. Parthey and M. Pinder, Itinerarium Antonini Augusti et Hierosolymitanum (Berlin 1848), public domain (https://archive.org/details/bub_gb_uAVYqu_XP7IC). A few names and figures that are hard to read there follow O. Cuntz, Itineraria Romana I (1929).
-- Vicarello cups: LIST v1.2 (Kase, Hermankova, Sobotkova, https://zenodo.org/records/10473706), CC BY 4.0, from EDCS and EDH.
+- Vicarello cups and the cups of Hadrian's Wall: LIST v1.2 (Kase, Hermankova, Sobotkova, https://zenodo.org/records/10473706), CC BY 4.0, from EDCS and EDH.
 - Peutinger map: OmnesViae, Rene Voorburg (https://omnesviae.org), MIT licence.
 - Ravenna Cosmography: M. Pinder and G. Parthey, Ravennatis anonymi Cosmographia (Berlin 1860), public domain.
 - Arrian, Periplus Ponti Euxini: Perseus Digital Library (https://www.perseus.tufts.edu/), CC BY-SA 4.0.

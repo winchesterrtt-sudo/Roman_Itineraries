@@ -4,9 +4,9 @@
   const PAGE = 100, FIELDS = ['q', 'it', 'road', 'prov', 'm', 'c', 's', 'g'];
   const TILES = 'https://winchesterrtt-sudo.github.io/Roman-Maps/tiles/map_files/';   // tiles of the Empire map, AD 125
   const MAP = { width: 20426, height: 14174, tile: 512 };
-  const COL = ['#c4302b', '#1f6fb5', '#e0a100', '#2b8a3e', '#7b3fa0', '#d9661f', '#0f8f8f', '#5a5a5a', '#c2378f', '#7a5a1e', '#2f2fa8', '#127fc4', '#8f3f2a', '#4f7a1a', '#a0306a', '#b5651d', '#3a5f7d', '#6a7f00'];
+  const COL = ['#c4302b', '#1f6fb5', '#e0a100', '#2b8a3e', '#7b3fa0', '#d9661f', '#0f8f8f', '#5a5a5a', '#c2378f', '#7a5a1e', '#2f2fa8', '#127fc4', '#8f3f2a', '#4f7a1a', '#a0306a', '#b5651d', '#3a5f7d', '#6a7f00', '#a8325a'];
   const ROADS = new Set([0, 2, 3, 7, 9, 10]);   // itineraries by road; the others go by sea or have no course
-  const SHORT = ['Antonine, land', 'Antonine, sea', 'Vicarello cups', 'Bordeaux', 'Peutinger map', 'Ravenna', 'Arrian, Black Sea', 'Stone, clay and wood', 'Rutilius', 'Horace', 'Papyrus', 'Stadiasmus, sea', 'Menippus, Black Sea', 'Isidore, Parthia', 'Marcian, Outer Sea', 'Erythraean Sea', 'Anonymous, Black Sea', 'Pseudo-Scylax'];
+  const SHORT = ['Antonine, land', 'Antonine, sea', 'Vicarello cups', 'Bordeaux', 'Peutinger map', 'Ravenna', 'Arrian, Black Sea', 'Stone, clay and wood', 'Rutilius', 'Horace', 'Papyrus', 'Stadiasmus, sea', 'Menippus, Black Sea', 'Isidore, Parthia', 'Marcian, Outer Sea', 'Erythraean Sea', 'Anonymous, Black Sea', 'Pseudo-Scylax', 'Hadrian\'s Wall cups'];
   let D, HAY = [], found = [], shown = 0, viewer, ctx, cv, dots = [], lines = [], picked = -1;
 
   const fold = s => String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/j/g, 'i').replace(/v/g, 'u');
