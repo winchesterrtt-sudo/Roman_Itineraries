@@ -14,6 +14,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   // stop fields: itinerary, part, number, name, reference, distance, unit, match, place, notes, next stops, confidence, reasoning, previous and next placed stop [name, km, km in the text, km allowed, fits, ground, km along the road], 1 where the ground explains a short line, status
   const place = s => s[8] == null ? null : D.places[s[8]];
+  let NO = [];   // number of each road section in the menu
   const roadName = p => { const t = D.parts[p][2].replace(/^First stop (.*), last stop (.*)$/, '$1 to $2'); return D.parts[p][0] === 2 ? 'Cup ' + D.parts[p][1] + ': ' + t : t; };
   const dist = s => s[5] === '' ? '' : Number(s[5]).toLocaleString('en-GB') + ' ' + D.units[s[6]];
   // Every filter narrows the others: a menu lists only the choices that still give a stop, with the number of stops.
@@ -46,7 +47,7 @@
     for (const f in own) {
       const now = val(f), opt = (v, l) => N[f].has(String(v)) || String(v) === now ? `<option value="${esc(v)}">${esc(l)} (${n(N[f].get(String(v)))})</option>` : '';
       if (f === 'road') {
-        const G = D.itineraries.map((x, i) => (val('it') === '' || +val('it') === i) ? D.parts.map((p, k) => p[0] === i && p[1] !== '' ? opt(k, (i < 2 ? p[1] + '. ' : '') + roadName(k)) : '').join('') : '');
+        const G = D.itineraries.map((x, i) => (val('it') === '' || +val('it') === i) ? D.parts.map((p, k) => p[0] === i && p[1] !== '' ? opt(k, (NO[k] ? NO[k] + '. ' : '') + roadName(k)) : '').join('') : '');
         const some = G.some(Boolean);
         $(f).innerHTML = `<option value="">${some ? 'All road sections' : val('it') !== '' ? 'Not divided into sections' : 'None'}</option>` + G.map((x, i) => x && (val('it') === '' ? `<optgroup label="${esc(D.itineraries[i][0])}">${x}</optgroup>` : x)).join('');
         $(f).disabled = !some;
@@ -65,6 +66,8 @@
     const res = await fetch(new URL('data/itineraries.json', location.href));
     if (!res.ok) throw new Error('data file not found');
     D = await res.json();
+    // the roads of the Antonine Itinerary are numbered 1, 2, 3 in the menu, in the order of the text; parts without stops get no number
+    const full = new Set(D.stops.map(s => s[1])), run = {}; NO = D.parts.map((p, k) => p[0] < 2 && p[1] !== '' && full.has(k) ? run[p[0]] = (run[p[0]] || 0) + 1 : 0);
     HAY = D.stops.map(s => { const p = place(s) || []; return ' ' + words([s[3], p[0], p[1]].join(' ')).join(' '); });
     ['m', 'c', 's', 'g'].forEach(f => { ANY[f] = [...$(f).options].slice(1).map(o => [o.value, o.textContent]); });
     ANY.it = D.itineraries.map((x, k) => [k, x[0]]);
